@@ -1,0 +1,80 @@
+.header {
+  background: transparent;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo left */
+.logo {
+  flex: 1;
+}
+
+/* Menu center */
+.menu {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.menu ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;    
+  padding: 0;   /* remove underline gap */
+}
+
+.menu a {
+  text-decoration: none;
+  color: #252323;
+  transition: 0.2s ease;
+}
+
+.menu a:hover {
+  text-decoration: underline;  /* only underline on hover */
+  color: #cc5200;
+}
+
+.menu a.active {
+  text-decoration: underline;  /* underline active */
+  color: #cc5200;
+  font-weight: bold;
+}
+/* Auth buttons right */
+.auth-button {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.btn {
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.2s ease;
+  font-weight: 500;
+}
+
+.login {
+  color: #333;
+  border: 1px solid transparent;
+}
+
+.login:hover {
+  background: #f5f5f5;
+}
+
+.register {
+  background: #cc5200;
+  color: #fff;
+}
+
+.register:hover {
+  background: #b34700;
+}

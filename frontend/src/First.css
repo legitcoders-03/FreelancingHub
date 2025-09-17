@@ -1,0 +1,60 @@
+nav h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #fff;
+
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+nav {
+  display: flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 0.5rem 1rem;
+  border-bottom: solid 1px #807d7d;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.2rem;
+  border: solid 1px rgb(22, 22, 22);
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem; 
+}
+
+nav a[aria-current='page'] {
+  color: #000;
+  background-color: #d4d4d4;
+}
+
+h2 {
+  font-size: 3.5em;
+}
+
+h2 > span{
+  position: relative;
+  display: inline-block;
+  color: #ff8800;
+  height: 1.25em;
+  vertical-align: bottom;
+  overflow: hidden;
+}
+
+h2 >span>span{
+  display: block;
+  animation: animate 5s infinite ease;
+}
+
+@keyframes animate{
+  0% {transform: translateY(0%);}
+  25% {transform: translateY(-100%);}
+  50% {transform: translateY(-200%);}
+  75% {transform: translateY(-300%);}
+  100% {transform: translateY(-400%);}
+}
